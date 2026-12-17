@@ -1,0 +1,1558 @@
+/* -----------------Index html --------------------- */
+        *{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background: #ffffff;
+}
+/* ============= top bar ===============*/
+.top-bar{
+    height: 50px;
+    background: #003f35;
+    color: white;
+     
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 5%;
+    font-size: 15px;
+}
+.contact{
+    display: flex;
+    gap: 35px;
+}
+.contact i {
+   margin-right: 8px;
+}
+
+/* ================havbar============= */
+
+.navbar{
+    height: 118px;
+    padding: 0 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: white;
+    box-shadow: 0 2px 10px rgba( 0,0,0,0.08);
+}
+.logo-area{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.logo-circle{
+    width: 90px;
+
+    border: 3px solid #00845c;
+    border-radius: 50%;
+
+    justify-content: center;
+    align-items: center;
+}
+.logo-area h1{
+     font-size: 38px;
+     margin-bottom: 5px;
+
+}
+.logo-area p{
+    font-size: 18px;
+    color: #4b5563;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+.menu a {
+   text-decoration: none;
+    color: #111;
+    font-size: 17px;
+    padding: 42px 5px;
+}
+
+
+/* hero section */
+
+.hero{
+    min-height: 460px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: bold;
+
+    padding: 25px 6%;
+    background: #eff8f9; 
+    
+}
+
+.hero-text{
+    width: 48%;
+    font-size: 30px;
+    color: white;
+}
+
+.hero-text h2{
+    color: black;
+}
+
+.hero-text h2 span {
+    color:#003f35;
+}
+
+.hero-text p{
+    font-size: 19px;
+    line-height: 1.7;
+    color: rgb(88, 88, 88);
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+
+    background: #00845c;
+    color: white;
+
+    padding: 17px 28px;
+    border-radius: 12px;
+
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+
+}
+
+.explore-btn:hover {
+    background-color: #003f35;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* image */
+.hero-image{
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+.hero-image img{
+    width: 100%;
+    max-width: 600px;
+    box-shadow: #003f35;
+
+}
+
+ .sec{
+    display: grid;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 23px 21px;
+    margin: 42px;
+    border-radius: 11px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    place-items: center;
+    background: #def7f2;
+    font-size: 15px;
+    color: #003f35;
+}
+
+.sec:hover {
+    box-shadow: 0 5px 28px #003f35;
+} 
+
+.section {
+    padding: 24px 5% 12px;
+}
+
+.section > h2 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 22px;
+    color: #003f35;
+}
+
+.section > h2::after {
+    display: block;
+    width: 48px;
+    height: 3px;
+    background: #0795a0;
+    margin: 7px auto 0;
+}
+
+/* Course Cards */
+.courses-container {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.course-cards {
+    flex: 1 1 270px;
+    max-width: 390px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #e0e7eb;
+    border-radius: 9px;
+    transition: 0.3s;
+    color: #00616b;
+}
+
+.course-cards:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 20px #003b451a;
+    border-color: #0795a0;
+}
+
+.course-icon {
+    background: #e0f3f2;
+    padding: 12px;
+    font-size: 29px;
+    border-radius: 9px;
+}
+
+.course-cards h3,
+.feature h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.course-cards p,
+.feature p {
+    font-size: 13px;
+    color: #555f6b;
+}
+
+.course-cards .subtitle {
+    color: #007782;
+    margin-bottom: 7px;
+}
+
+/* Features */
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px;
+    border-right: 1px solid #e1e5e8;
+}
+
+.feature:last-child {
+    border-right: none;
+}
+
+.feature span {
+    font-size: 26px;
+}
+
+.feature h3 {
+    color: #00616b;
+}
+
+
+.learning {
+    border-top: 1px solid #e5e8eb;
+    margin: 12px 5% 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* Testimonial */
+.testimonial {
+    margin: 18px 6% 20px;
+    padding: 18px;
+    text-align: center;
+    background: #eff8f7;
+    border: 1px solid #d4e9e7;
+    border-radius: 8px;
+}
+
+.testimonial p {
+    font-size: 16px;
+    font-style: italic;
+}
+
+.testimonial strong {
+    color: #007782;
+    font-size: 14px;
+}
+
+ /* call to action */
+.call-to-action {
+    background: #eff8f9;
+    color: #003f35;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.call-to-action h2 {
+    font-size: 25px;
+    color: #003f35;
+}
+
+.call-to-action p {
+    font-size: 14px;
+    color: #003f35;
+}
+
+.call-to-action-btn {
+    background: #003f35;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.call-to-action-btn:hover {
+    background: #00845c;
+    color: white;
+}
+
+/* -------------------------------course html------------------------------ */
+
+
+.courses-section {
+    padding: 18px 7.5% 25px;
+}
+
+.section-heading{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+    margin-bottom: 3px;
+    color: #003f35;
+}
+
+.section-heading p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.view-btn {
+    color: #145c67;
+    text-decoration: none;
+    border: 1px solid #287d83;
+    padding: 9px 16px;
+    border-radius: 25px;
+    white-space: nowrap;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.view-btn:hover {
+    background: #e9f6f7;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.course-card {
+    padding: 8px 9px 14px;
+    border: 1px solid #e3e8eb;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(30, 60, 75, 0.07);
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(30, 60, 75, 0.12);
+}
+
+.course-banner {
+    height: 68px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 12px 18px;
+    margin-bottom: 12px;
+}
+
+.course-banner span {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.blue {
+    background: #e7f3ff;
+}
+
+.blue span {
+    background: #2585c5;
+}
+
+.green {
+    background: #eaf7ed;
+}
+
+.green span {
+    background: #2a9d66;
+}
+
+.purple {
+    background: #f1eafb;
+}
+
+.purple span {
+    background: #7952c8;
+}
+
+.orange {
+    background: #fff0e5;
+}
+
+.orange span {
+    background: #f17c2d;
+}
+
+.course-card h3 {
+    font-size: 16px;
+    margin: 0 10px 7px;
+    color: #2a9d66;
+}
+
+.course-card > p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0 10px 10px;
+}
+
+.course-card ul {
+    list-style: none;
+    padding: 0 10px;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.course-card li {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 5px;
+    color: #425d6c;
+}
+
+.course-card li b {
+    color: #193e4d;
+    flex-shrink: 0;
+}
+
+.course-card li:first-child::first-letter {
+    color: #168492;
+}
+
+.enroll-btn {
+    display: block;
+    text-align: center;
+    background: #147681;
+    color: white;
+    padding: 9px 5px;
+    margin: 0 10px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Features */
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 23px 7.5%;
+    background: #eff8f9;
+}
+
+.feature h4{
+   color: #2a9d66;
+} 
+
+/* -------------------------------About html------------------------------ */
+
+
+.container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 25px 5% 20px;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+/* Information Cards */
+.card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 23px 21px;
+    margin: 42px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 28px #003f35;
+}
+
+.icon {
+    min-width: 62px;
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #def7f2;
+    font-size: 29px;
+}
+
+.card h2,
+.vision-box h2,
+.cta h2 {
+    color: #003f35;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 7px;
+}
+
+.card p,
+.vision-box p {
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.card ul {
+    list-style: none;
+    margin-top: 9px;
+}
+
+.card li {
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.card li::before {
+    content: "✓";
+    color: var(--teal);
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.text-btn {
+    display: inline-block;
+    color: var(--teal-dark);
+    background: var(--light);
+    border: 1px solid #c6eee7;
+    padding: 6px 15px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.text-btn:hover {
+    background: #d0f3ed;
+}
+
+/*  Vision and Philosophy */
+.vision-box {
+    padding: 25px 22px 20px;
+    margin-bottom: 16px;
+    background: linear-gradient(120deg, #effaf8, #f3fbfc);
+    border: 1px solid #e2f3f0;
+    border-radius: 11px;
+}
+
+.vision-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.vision-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 0 10px;
+}
+
+.vision-item + .vision-item {
+    border-left: 1px solid #cce6e4;
+    padding-left: 28px;
+}
+
+.vision-item p + p {
+    margin-top: 1px;
+}
+
+/*  Learning Steps  */
+.steps {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 23px;
+    padding: 15px 10px;
+    background: #e0f7f2;
+    border: 1px solid #d1f0e9;
+    border-radius: 13px;
+}
+
+.steps div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.steps span {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--teal);
+    color: white;
+    font-size: 14px;
+}
+
+.steps > b {
+    color: var(--teal);
+    font-size: 25px;
+}
+
+.cta {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 20px 25px;
+    margin: 16px 0 0;
+    background: linear-gradient(100deg, #edf9f7, #f3fcfc);
+    border-radius: 10px;
+}
+
+.cta-icon {
+    font-size: 37px;
+}
+
+.cta > div:nth-child(2) {
+    flex: 1;
+}
+
+.cta h2 {
+    margin-bottom: 3px;
+    color: #003f35;
+}
+
+.cta p {
+    font-size: 13px;
+}
+
+
+.primary-btn {
+    background: #003f35;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #00845c;
+    color: white;
+}
+
+/* ----------------------------------contect html--------------------------------------- */
+
+        
+ .container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 0;
+} 
+
+.main-heading {
+  text-align: center;
+  color:  #00845c;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.intro{
+  text-align: center;
+  font-size: 17px;
+  color: #555;
+  margin-bottom: 35px;
+}
+
+.contact-info{
+background: white;
+padding: 25px;
+border-radius: 15px;
+box-shadow: 0 5px 15px #003f35;
+margin-bottom: 30px;
+}
+
+h2 {
+ color:  #00845c;
+ border-bottom: 2px solid  #00845c;
+ padding-bottom: 8px;
+}
+
+.contact-info p {
+font-size: 17px;
+line-height: 1.6;
+}
+
+.contact-info b {
+color:  #00845c;
+}
+
+/* Form */
+
+form {
+background-color: white;
+max-width: 650px;
+margin: 25px auto;
+padding: 30px;
+border-radius: 15px;
+box-shadow: 0 5px 20px  #003f35;
+}
+
+form > label {
+display: block;
+font-weight: bold;
+margin-top: 10px;
+color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 7px;
+   border: 1px solid #bbb;
+  border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+select:focus,
+textarea:focus {
+   outline: none;
+   border: 2px solid  #003f35;
+   box-shadow: 0 0 6px  #003f35;
+}
+
+/* Radio buttons */
+
+.radio-group {
+   margin-top: 10px;
+}
+
+.radio-group label {
+   margin-right: 20px;
+  font-weight: normal;
+}
+
+input[type="radio"] {
+  margin-right: 5px;
+}
+
+/* Buttons */
+
+input[type="submit"] {
+   padding: 12px 25px;
+   border: none;
+   border-radius: 8px;
+   color: white;
+   font-size: 16px;
+   cursor: pointer;
+   margin-top: 15px;
+}
+
+input[type="submit"] {
+   background-color:  #00845c;
+}
+
+input[type="submit"]:hover {
+    background-color: #003f35;
+    transform: scale(1.05);
+}
+
+
+/* ----------------------------------footer----------------------------------- */
+ .footer{
+    background: #003f35;
+    padding: 25px;
+    font-family: arial;
+    color: white;
+    border-top: 3px solid white  ;
+    text-align: center;
+ }  
+ .footer h2{
+    color:white ;
+    font-size: 30px;
+ }
+ .footer p {
+    margin: 10px 0;
+ }
+.links{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 25px 0;
+    gap: 15px;
+}
+.links h3{
+    color:rgb(201, 201, 201);
+    margin-bottom: 12px;
+}
+.links a{
+    display: block;
+    text-decoration: none;
+    color: white;
+    margin-bottom: 10px;
+}
+.links a:hover {
+    color: #00c896;
+}
+.bottom{
+    text-align: center;
+    font-size: 14px;
+}
+
+
+
+/* ==================================
+   RESPONSIVE DESIGN
+================================== */
+
+/* Tablet */
+@media (max-width: 992px) {
+
+    .navbar {
+        padding: 15px 4%;
+        gap: 20px;
+    }
+
+    .menu {
+        gap: 20px;
+    }
+
+    .menu a {
+        padding: 15px 4px;
+        font-size: 15px;
+    }
+
+    .hero {
+        min-height: auto;
+        gap: 25px;
+    }
+
+    .hero-text {
+        width: 50%;
+        font-size: 25px;
+    }
+
+    .hero-image {
+        width: 45%;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .top-bar {
+        height: auto;
+        min-height: 50px;
+        padding: 12px 5%;
+    }
+
+    .contact {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .navbar {
+        height: auto;
+        flex-direction: column;
+        padding: 20px 5%;
+        gap: 15px;
+    }
+
+    .logo-area {
+        gap: 15px;
+    }
+
+    .logo-circle {
+        width: 75px;
+        height: 75px;
+        object-fit: cover;
+    }
+
+    .logo-area h1 {
+        font-size: 30px;
+    }
+
+    .logo-area p {
+        font-size: 14px;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 18px;
+    }
+
+    .menu a {
+        padding: 10px 4px;
+        font-size: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .hero-text {
+        width: 100%;
+        font-size: 23px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+        margin: 18px auto 22px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .sec {
+        margin: 24px 5%;
+        padding: 22px 18px;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .feature {
+        border-right: none;
+    }
+
+    .call-to-action {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 6%;
+    }
+
+    .links {
+        justify-content: center;
+        gap: 25px;
+    }
+}
+
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .contact {
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        font-size: 13px;
+    }
+
+    .logo-area {
+        gap: 10px;
+    }
+
+    .logo-circle {
+        width: 60px;
+        height: 60px;
+    }
+
+    .logo-area h1 {
+        font-size: 25px;
+    }
+
+    .logo-area p {
+        font-size: 12px;
+    }
+
+    .menu {
+        gap: 5px 12px;
+    }
+
+    .menu a {
+        font-size: 14px;
+        padding: 8px 3px;
+    }
+
+    .hero {
+        padding: 30px 5%;
+    }
+
+    .hero-text {
+        font-size: 20px;
+    }
+
+    .hero-text h2 {
+        font-size: 27px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .explore-btn {
+        padding: 13px 20px;
+        font-size: 15px;
+    }
+
+    .sec {
+        margin: 18px 4%;
+        padding: 20px 15px;
+        font-size: 14px;
+    }
+
+    .sec h2 {
+        font-size: 20px;
+    }
+
+    .section > h2 {
+        font-size: 23px;
+    }
+
+    .courses-container {
+        gap: 14px;
+    }
+
+    .course-cards {
+        flex: 1 1 100%;
+        padding: 16px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .call-to-action h2 {
+        font-size: 21px;
+    }
+
+    .links {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer {
+        padding: 24px 15px;
+    }
+
+    .footer h1 {
+        font-size: 26px;
+    }
+}
+
+
+/* ===================================
+   COURSES PAGE RESPONSIVE DESIGN
+=================================== */
+
+/* Tablet Responsive */
+@media (max-width: 992px) {
+
+    .courses-section {
+        padding: 20px 5%;
+    }
+
+    .course-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    .view-btn {
+        align-self: flex-start;
+    }
+
+    .course-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+}
+
+
+/* Small Mobile Responsive */
+@media (max-width: 480px) {
+
+    .courses-section {
+        padding: 18px 4%;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .view-btn {
+        font-size: 11px;
+        padding: 8px 13px;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .course-card {
+        width: 100%;
+    }
+
+    .course-card h3 {
+        font-size: 16px;
+    }
+
+    .course-card > p {
+        font-size: 13px;
+    }
+
+    .course-card li {
+        font-size: 12px;
+    }
+
+}
+
+
+/* ==================================
+   ABOUT PAGE RESPONSIVE DESIGN
+================================== */
+
+/* Tablet Responsive */
+@media (max-width: 992px) {
+
+    .two-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 15px 4%;
+        gap: 15px;
+    }
+
+    .card {
+        margin: 10px;
+        padding: 20px 18px;
+        gap: 14px;
+    }
+
+    .vision-box {
+        margin: 12px 5%;
+        padding: 22px 18px;
+    }
+
+    .vision-grid {
+        gap: 15px;
+    }
+
+    .vision-item {
+        gap: 12px;
+    }
+
+    .vision-item + .vision-item {
+        padding-left: 16px;
+    }
+
+    .cta {
+        margin: 15px 5%;
+        padding: 20px;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .two-columns {
+        grid-template-columns: 1fr;
+        padding: 20px 5%;
+        gap: 16px;
+    }
+
+    .card {
+        margin: 0;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .vision-box {
+        margin: 0 5% 18px;
+        padding: 20px 16px;
+    }
+
+    .vision-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .vision-item + .vision-item {
+        border-left: none;
+        border-top: 1px solid #cce6e4;
+        padding: 18px 0 0;
+    }
+
+    .steps {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .steps > b {
+        display: none;
+    }
+
+    .steps div {
+        font-size: 12px;
+    }
+
+    .cta {
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 16px 5%;
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .cta h2 {
+        font-size: 21px;
+    }
+
+}
+
+
+/* Small Mobile Responsive */
+@media (max-width: 480px) {
+
+    .two-columns {
+        padding: 18px 4%;
+    }
+
+    .card {
+        padding: 17px 15px;
+        gap: 12px;
+    }
+
+    .card h2 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 13px;
+    }
+
+    .card li {
+        font-size: 12px;
+    }
+
+    .icon {
+        width: 50px;
+        min-width: 50px;
+        height: 50px;
+        font-size: 23px;
+    }
+
+    .vision-box {
+        padding: 18px 14px;
+    }
+
+    .vision-item {
+        gap: 10px;
+    }
+
+    .vision-item h2 {
+        font-size: 18px;
+    }
+
+    .vision-item p {
+        font-size: 12px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .steps div {
+        font-size: 13px;
+    }
+
+    .cta {
+        padding: 18px 15px;
+    }
+
+    .cta h2 {
+        font-size: 19px;
+    }
+
+    .cta p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .primary-btn {
+        padding: 10px 16px;
+        font-size: 13px;
+        white-space: normal;
+    }
+
+}
+
+
+/* ===================================
+   CONTACT PAGE RESPONSIVE DESIGN
+=================================== */
+
+/* Tablet Responsive */
+@media (max-width: 992px) {
+
+    .container {
+        width: 92%;
+        padding: 25px 0;
+    }
+
+    .contact-info {
+        padding: 22px;
+    }
+
+    form {
+        width: 100%;
+        padding: 25px;
+    }
+
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .main-heading {
+        font-size: 30px;
+    }
+
+    .intro {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 25px;
+    }
+
+    .contact-info {
+        padding: 20px;
+    }
+
+    .contact-info p {
+        font-size: 15px;
+    }
+
+    form {
+        width: 100%;
+        max-width: 100%;
+        padding: 22px;
+        margin: 20px auto;
+    }
+
+    form h2 {
+        font-size: 22px;
+    }
+
+    .radio-group {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px 15px;
+    }
+
+    .radio-group label {
+        margin-right: 0;
+    }
+
+}
+
+
+/* Small Mobile Responsive */
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+        padding: 20px 0;
+    }
+
+    .main-heading {
+        font-size: 25px;
+    }
+
+    .intro {
+        font-size: 13px;
+    }
+
+    .contact-info {
+        padding: 16px;
+    }
+
+    .contact-info h2 {
+        font-size: 20px;
+    }
+
+    .contact-info p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    form {
+        padding: 18px 15px;
+        margin: 18px auto;
+    }
+
+    form h2 {
+        font-size: 19px;
+    }
+
+    form > label {
+        font-size: 14px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+        padding: 11px;
+        font-size: 14px;
+    }
+
+    .radio-group {
+        gap: 10px;
+    }
+
+    .radio-group label {
+        font-size: 13px;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+        font-size: 14px;
+        padding: 12px;
+    }
+
+}
